@@ -1,6 +1,6 @@
-* De Opdracht
-* Doel van de opdracht
-* Definition of Done
+* [De Opdracht](https://github.com/kosterm14/proof-of-concept-zero-state/wiki/Analyse#de-opdracht)
+* [Doel van de opdracht](https://github.com/kosterm14/proof-of-concept-zero-state/wiki/Analyse#doel-van-de-opdracht)
+* [Definition of Done](https://github.com/kosterm14/proof-of-concept-zero-state/wiki/Analyse#definition-of-done)
 
 ## De Opdracht
 Zero State ontwerpen voor een data driven online concept voor een opdrachtgever
