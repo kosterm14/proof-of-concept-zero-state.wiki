@@ -1,10 +1,14 @@
-## De opdracht
+* De Opdracht
+* Doel van de opdracht
+* Definition of Done
+
+## De Opdracht
 Zero State ontwerpen voor een data driven online concept voor een opdrachtgever
 
 ## Doel van de opdracht
 Leren een Zero State te ontwerpen met visuele hiërarchie, zodat gebruikers weten waar ze moeten kijken en welke dingen op het scherm belangrijk zijn.
 
-## Definition of done
+## Definition of Done
 Deze opdracht is done als:
 
 - [ ] Er zijn meerdere schetsen van een Zero State gemaakt waarin is geexperimenteerde met Visuele Hierarchie 
