@@ -1,6 +1,6 @@
-* Zero State
-* Schetsen
-* Uitgewerkte Design
+* [Zero State](https://github.com/kosterm14/proof-of-concept-zero-state/wiki/Ontwerpen#zero-state)
+* [Schetsen](https://github.com/kosterm14/proof-of-concept-zero-state/wiki/Ontwerpen#schetsen)
+* [Uitgewerkte Design](https://github.com/kosterm14/proof-of-concept-zero-state/wiki/Ontwerpen#uitgewerkte-design)
 
 ## Zero State
 Ik begon met de zero state van mijn website. Hierbij gebruikte ik de viewport van een mobiel apparaat (Iphone 14 Pro Max)
